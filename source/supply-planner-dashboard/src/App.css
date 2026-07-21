@@ -4,6 +4,11 @@
   position: fixed;
   top: 0;
   left: 0;
+  right: 0;
+  background-color: #ffffff;
+  z-index: 10;
+  padding-bottom: 8px;
+  
 }
 .heading > header > h1 {
   margin-top: 5px;
